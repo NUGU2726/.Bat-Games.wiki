@@ -1,4 +1,4 @@
-Welcome to the .Bat-Games wiki!
+
 반갑습니다. 유저 여러분
 위키인뎁쇼.
 
